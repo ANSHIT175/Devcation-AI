@@ -216,4 +216,4 @@ Contributions, suggestions, and improvements are welcome!
 ## 🌟 Final Note
 
 This project aims to simplify student growth journeys by making opportunities accessible, personalized, and efficient.
-If you found this useful, consider ⭐ starring the repository
+If you found this useful, consider ⭐ starring the repository.
