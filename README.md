@@ -209,7 +209,7 @@ The performance of the system can be evaluated based on recommendation accuracy,
 
 ## ⭐ Contribution
 
-Contributions, suggestions, and improvements are welcome!
+Contributions, suggestions, and improvements are welcome
 
 ---
 
